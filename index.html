@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinotha V · full‑stack engineer</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;1,14..32,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- external CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- sticky navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo-glow">Vinotha V</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="star-field"></div>
+        <!-- keep stars as background only -->
+        <div class="container hero-content-center">
+          <div class="hero-grid reveal">
+            <div class="hero-image">
+              <div class="profile-ring">
+                <!-- renamed from glowing-ring to be neutral -->
+                <!-- YOUR PHOTO GOES HERE - replace the span with img tag when ready -->
+                <span class="profile-icon">👤</span>
+                <!-- when you have photo: <img src="your-photo.jpg" alt="Vinotha V" class="profile-photo"> -->
+              </div>
+            </div>
+            <div class="hero-text">
+              <h1 class="name-title">Vinotha V</h1>
+              <!-- renamed from glow-name -->
+              <div class="role-divider">
+                <span class="role-part">Software Engineer</span>
+                <span class="role-pipe">|</span>
+                <span
+                  class="role-part highlight-role"
+                  id="typing-target"
+                ></span>
+              </div>
+              <!-- YOUR EXACT SUMMARY -->
+              <p class="hero-summary">
+                Final-year Computer Science and Engineering student with strong
+                skills in Web Development, JavaScript, React.js, and SQL.
+                Experienced in building responsive web applications and
+                integrating REST APIs.
+              </p>
+              <a href="#contact" class="btn-primary">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">About Me</h2>
+          <div class="about-card reveal">
+            <!-- using card instead of grid to avoid extra image -->
+            <div class="about-content-single">
+              <p class="about-text">
+                I'm a
+                <span class="text-highlight"
+                  >Computer Science and Engineering student</span
+                >
+                (2022–2026) with a passion for building modern web applications.
+                My technical toolkit includes
+                <span class="text-highlight">JavaScript, React.js, and SQL</span
+                >, and I enjoy creating responsive, user-friendly interfaces
+                backed by robust logic.
+              </p>
+              <p class="about-text">
+                Throughout my academic journey, I've developed strong
+                problem-solving skills in
+                <span class="text-highlight">Java and data structures</span>,
+                and I actively apply them to full‑stack projects. I'm now
+                seeking opportunities to contribute to impactful software
+                solutions as I prepare to graduate.
+              </p>
+              <div class="about-details">
+                <div class="detail-item">
+                  <span class="detail-label">Education</span>
+                  <span class="detail-value">B.E CSE · 8.4 CGPA</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">Interests</span>
+                  <span class="detail-value">Web Dev · Full Stack · UI/UX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      /* about section – to be pasted inside style.css */
+
+      <!-- Note: The <style> block above should be merged into your main style.css file -->
+      <!-- The HTML should be placed exactly between the hero and skills sections -->
+
+      <!-- SKILLS section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card glass reveal">
+              <h3>Programming Languages</h3>
+              <div class="skill-items">
+                <span class="skill-tag">Java</span
+                ><span class="skill-tag">C</span
+                ><span class="skill-tag">C++</span
+                ><span class="skill-tag">Python</span>
+              </div>
+              <div class="progress-bar" data-progress="90"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3>Web Technologies</h3>
+              <div class="skill-items">
+                <span class="skill-tag">HTML5</span
+                ><span class="skill-tag">CSS3</span
+                ><span class="skill-tag">JavaScript (ES6+)</span
+                ><span class="skill-tag">React.js</span>
+              </div>
+              <div class="progress-bar" data-progress="88"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3>Databases</h3>
+              <div class="skill-items">
+                <span class="skill-tag">SQL</span
+                ><span class="skill-tag">MySQL</span>
+              </div>
+              <div class="progress-bar" data-progress="75"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3>Tools & Platforms</h3>
+              <div class="skill-items">
+                <span class="skill-tag">VS Code</span
+                ><span class="skill-tag">Figma</span
+                ><span class="skill-tag">Google Colab</span>
+              </div>
+              <div class="progress-bar" data-progress="85"><span></span></div>
+            </div>
+            <div class="skill-card glass reveal">
+              <h3>Machine Learning</h3>
+              <div class="skill-items">
+                <span class="skill-tag">scikit‑learn</span
+                ><span class="skill-tag">pandas</span
+                ><span class="skill-tag">NumPy</span>
+              </div>
+              <div class="progress-bar" data-progress="60"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card glass reveal">
+              <div class="project-title">Travel Car Booking</div>
+              <div class="project-tech">
+                <span class="tech-badge">React.js</span>
+              </div>
+              <p class="project-desc">
+                Responsive car booking with reusable components & mobile‑first
+                UI.
+              </p>
+              <div class="project-date">Jan 2026</div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-title">Fresh Green – Grocery</div>
+              <div class="project-tech">
+                <span class="tech-badge">React</span
+                ><span class="tech-badge">REST API</span>
+              </div>
+              <p class="project-desc">
+                Integrated OpenFoodFacts API, dynamic product data & search.
+              </p>
+              <div class="project-date">Feb 2025</div>
+            </article>
+            <article class="project-card glass reveal">
+              <div class="project-title">Public Pulse</div>
+              <div class="project-tech">
+                <span class="tech-badge">React.js</span>
+              </div>
+              <p class="project-desc">
+                Gov. service rating with authentication & review dashboard.
+              </p>
+              <div class="project-date">July 2025</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERNSHIP section -->
+      <section id="internship" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Internship</h2>
+          <div class="timeline-grid">
+            <div class="timeline-card glass reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3>Java Programming Intern – CodSoft</h3>
+                <ul class="intern-details">
+                  <li>
+                    Developed core Java modules and console-based applications
+                  </li>
+                  <li>Collaborated on debugging and code optimisation tasks</li>
+                  <li>Followed OOP principles and version control (Git)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-card glass reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3>UI/UX Intern – Cognifyz Technologies</h3>
+                <ul class="intern-details">
+                  <li>
+                    Designed wireframes and high-fidelity prototypes in Figma
+                  </li>
+                  <li>Conducted user research and usability testing</li>
+                  <li>
+                    Collaborated with developers to ensure design consistency
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-card glass reveal">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <h3>Full Stack Intern – Ideal Formatic Solutions</h3>
+                <ul class="intern-details">
+                  <li>Built responsive frontend components with React.js</li>
+                  <li>Integrated REST APIs and managed state (Context API)</li>
+                  <li>Participated in daily stand-ups and code reviews</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS section -->
+      <section id="achievements" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Achievements</h2>
+          <div class="achievements-grid">
+            <div class="achievement-card glass reveal">
+              <span class="achievement-icon">🏆</span>
+              <h3>First Prize – UI/UX Design Competition</h3>
+              <p>
+                Recognised for innovative design thinking and user‑centric
+                prototype (2025).
+              </p>
+            </div>
+            <div class="achievement-card glass reveal">
+              <span class="achievement-icon">🚀</span>
+              <h3>Technical symposium participation</h3>
+              <p>
+                Active participant in paper presentations and coding challenges
+                at state‑level events.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Contact</h2>
+          <div class="contact-grid glass">
+            <div class="contact-details">
+              <div class="contact-item reveal">
+                <span class="contact-icon"
+                  ><i class="fas fa-envelope"></i
+                ></span>
+                <a href="mailto:vinothaveerasamy21@gmail.com"
+                  >vinothaveerasamy21@gmail.com</a
+                >
+              </div>
+              <div class="contact-item reveal">
+                <span class="contact-icon"
+                  ><i class="fab fa-linkedin"></i
+                ></span>
+                <a href="#">linkedin.com/in/vinotha-v</a>
+              </div>
+              <div class="contact-item reveal">
+                <span class="contact-icon"><i class="fab fa-github"></i></span>
+                <a href="https://github.com/Vinotha-Veerasamy" target="_blank"
+                  >github.com/Vinotha-Veerasamy</a
+                >
+              </div>
+              <div class="contact-item reveal">
+                <span class="contact-icon"
+                  ><i class="fas fa-map-marker-alt"></i
+                ></span>
+                <span>Chennai, India</span>
+              </div>
+            </div>
+            <div class="contact-form reveal">
+              <form id="contactForm">
+                <div class="form-group">
+                  <input type="text" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <input type="email" placeholder="Email address" required />
+                </div>
+                <div class="form-group">
+                  <textarea
+                    placeholder="Your message"
+                    rows="3"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-submit">send message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo-small">✧ Vinotha V ✧</div>
+          <div class="footer-icons">
+            <a href="mailto:vinothaveerasamy21@gmail.com" aria-label="Email"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://github.com/Vinotha-Veerasamy"
+              target="_blank"
+              aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+          </div>
+          <div class="footer-copyright">
+            <span class="star-decoration">✦</span> © 2026 Vinotha V · built with
+            interstellar intent <span class="star-decoration">✦</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- external JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
